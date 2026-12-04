@@ -57,5 +57,5 @@
 
 ## 📫 Contato
 
-- 💼 **LinkedIn:** [linkedin.com/in/arthur-rodrigues-neto-281463220](https://www.linkedin.com/in/arthur-rodrigues-neto-281463220/)
+- 💼 **LinkedIn:** [linkedin.com/in/arthur-rodrigues-neto-281463220](https://www.linkedin.com/in/arthur-rodrigues-neto/)
 - 📧 **E-mail:** arthurnetorodrigues@gmail.com
